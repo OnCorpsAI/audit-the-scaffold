@@ -1,0 +1,21 @@
+scaffold_ladder_run.py
+  s_b740b66a08b3c0::t_363db309177949 240,247-248,267-280,367
+test_scaffold_ladder.py
+  s_b740b66a08b3c0::t_769ea889ebfa33 627-711
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1bf201c52e68a4bdff4c85d11cd81cfe3f80ec90",
+  "prompts": {},
+  "sessions": {
+    "s_b740b66a08b3c0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "VioletMule",
+        "model": "unknown"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
