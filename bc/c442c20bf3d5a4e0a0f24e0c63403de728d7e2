@@ -1,0 +1,21 @@
+scaffold_ladder_run.py
+  s_f0492bfa2efc31::t_2759cd500fad2f 137-147,201
+test_scaffold_ladder.py
+  s_f0492bfa2efc31::t_180b80829ec331 494-521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bcc442c20bf3d5a4e0a0f24e0c63403de728d7e2",
+  "prompts": {},
+  "sessions": {
+    "s_f0492bfa2efc31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "FreshGoose",
+        "model": "unknown"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
