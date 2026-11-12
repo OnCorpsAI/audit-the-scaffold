@@ -1,0 +1,42 @@
+tach.toml
+  s_145189e3c992b9::t_f9236b2f69a0ed 74-79
+  s_3bb5de63f221c8::t_031540cc44a08c 73
+pyproject.toml
+  s_145189e3c992b9::t_f9236b2f69a0ed 88-89,145,151,187
+  s_145189e3c992b9::t_e236146af6b8ea 63
+test_scaffold_ladder.py
+  s_145189e3c992b9::t_26b8a04fc9fa79 190-200
+  s_145189e3c992b9::t_8dcbdfb8c74b56 1-164,166-179,181-182,185-186,188-189,201-354
+  s_145189e3c992b9::t_53b87414444450 165
+  s_145189e3c992b9::t_14cb04a307ecac 180,183-184,187
+scaffold_ladder.py
+  s_145189e3c992b9::t_745c4184d20870 156
+  s_3bb5de63f221c8::t_9369b5d21cf7f3 226
+  s_145189e3c992b9::t_14cb04a307ecac 2,18-19,33,147,150,173,282-283
+  s_145189e3c992b9::t_e0a864b46ec9c4 1,3-17,20-32,34-88,90-146,148-149,151-155,157-172,174-225,227-281,284-289
+  s_145189e3c992b9::t_f558c9a44ff1ee 89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c043caa528c93318c0efa2c07f3cf7f3dd1cc28c",
+  "prompts": {},
+  "sessions": {
+    "s_145189e3c992b9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "50715ff6-a6c4-4e08-8b2a-dd5c22357fc6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    },
+    "s_3bb5de63f221c8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5e7c2f02-f200-4a73-bd59-9d5a15d0e4f1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
