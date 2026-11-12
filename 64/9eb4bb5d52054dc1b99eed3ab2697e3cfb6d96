@@ -1,0 +1,19 @@
+test_llm_simulations.py
+  s_145189e3c992b9::t_20279ccd9c9d5e 2847-2863
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "649eb4bb5d52054dc1b99eed3ab2697e3cfb6d96",
+  "prompts": {},
+  "sessions": {
+    "s_145189e3c992b9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "50715ff6-a6c4-4e08-8b2a-dd5c22357fc6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
