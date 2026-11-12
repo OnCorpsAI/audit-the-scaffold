@@ -1,0 +1,20 @@
+llm_simulations.py
+  h_3b3487e502aca2 325-326,658
+scaffold_ladder_run.py
+  h_3b3487e502aca2 6-7,35,49,129-136,171,316,323-325,328-332
+test_llm_simulations.py
+  h_3b3487e502aca2 2864-2886
+test_scaffold_ladder.py
+  h_3b3487e502aca2 475-493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "56b452b0a61a38a17010f0375378e7cea2ab55d0",
+  "prompts": {},
+  "humans": {
+    "h_3b3487e502aca2": {
+      "author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
