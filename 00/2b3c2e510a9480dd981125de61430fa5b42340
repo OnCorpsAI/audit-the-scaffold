@@ -1,0 +1,23 @@
+scaffold_ladder.py
+  s_40af07907bdb4f::t_18228938878b0f 23,171-212
+scaffold_ladder_run.py
+  s_40af07907bdb4f::t_80eba0509ce856 216,240-243,271-272,274-275,325-327,347-352,361-362
+test_scaffold_ladder.py
+  s_40af07907bdb4f::t_41a6eddf94b694 522-626
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "002b3c2e510a9480dd981125de61430fa5b42340",
+  "prompts": {},
+  "sessions": {
+    "s_40af07907bdb4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "SweetBison",
+        "model": "unknown"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
