@@ -1,0 +1,14 @@
+scaffold_ladder_run.py
+  h_3b3487e502aca2 249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f17d7f02cf8e528336ab2d3cf675bdf09b74e8df",
+  "prompts": {},
+  "humans": {
+    "h_3b3487e502aca2": {
+      "author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
