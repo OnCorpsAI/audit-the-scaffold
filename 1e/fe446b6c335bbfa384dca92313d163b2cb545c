@@ -1,0 +1,19 @@
+test_scaffold_ladder.py
+  s_0c0ad50d0fbbf0::t_79f83b08e7bb0b 645-647,667,783-800
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1efe446b6c335bbfa384dca92313d163b2cb545c",
+  "prompts": {},
+  "sessions": {
+    "s_0c0ad50d0fbbf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "CopperCookie",
+        "model": "unknown"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
