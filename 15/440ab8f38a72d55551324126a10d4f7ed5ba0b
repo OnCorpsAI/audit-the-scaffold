@@ -1,0 +1,21 @@
+paper.tex
+  s_dc2be5e8c41021::t_2edc9bba7dafcf 7-8
+paper_appendix.tex
+  s_dc2be5e8c41021::t_1016ee48044435 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "15440ab8f38a72d55551324126a10d4f7ed5ba0b",
+  "prompts": {},
+  "sessions": {
+    "s_dc2be5e8c41021": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ThinSnail",
+        "model": "unknown"
+      },
+      "human_author": "Sebastian Bobadilla Suarez <sebastian.suarez@oncorps.io>"
+    }
+  }
+}
